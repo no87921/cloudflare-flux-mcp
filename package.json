@@ -1,0 +1,25 @@
+{
+  "name": "cloudflare-flux-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Cloudflare Workers AI image generation (FLUX, SDXL, Dreamshaper)",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "cloudflare-flux-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "cloudflare",
+    "flux",
+    "image-generation",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "form-data": "^4.0.0"
+  }
+}
